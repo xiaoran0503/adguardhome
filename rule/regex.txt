@@ -1,6 +1,6 @@
 ! [关圣®云去广告DNS 去广告规则列表]
 ! Title: regex.txt
-! Last Modified: 2026-11-29 00:45:52
+! Last Modified: 2026-11-29 14:54:40
 ! Homepage: https://github.com/xiaoran0503/adguardhome/
 ! 👇This Part Merge from: anti-AD 中文规则 (https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt)
 ||da.hornbach.*^
@@ -41,22 +41,16 @@
 ||impservice*.youdao.com^
 ||d*.ruiwen.com^
 ||ping.*.sogou.com^
-||xscp0*xq.com^
 ||adsmogo*.*^
 ||ssc.southpark*^
 ||adservice*.*^
-||ac*.786ip.com^
-||xdyn0*jy.com^
 ||xn--wxtr9fwyxk9c.*^
-||d*.xinshipu.com^
 ||p*-ad-sign.byteimg.com^
 ||at*.doubanio.com^
-||dm*.yxlady.com^
 ||same*.stockstar.com^
 ||gg*.miguvideo.com^
 ||dsp*.youdao.com^
 ||guanggao*.*^
-||hhba0*kdh.com^
 ||adsh*.*^
 @@||tongji.*kuwo.cn^
 ||minero-proxy-*.sh^
