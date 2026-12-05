@@ -66,5 +66,34 @@
 ! 说明：字节的埋点根域（snssdk / zijieapi / amemv / volces / ctobsnssdk / isnssdk）不做保护，
 ! 核心源里被拦的 29 条 snssdk 规则全是 log/mon/applog/mssdk 这类上报子域，属于该拦的范围。
 
+! ---------- 2026-12-05 AGH 拦截日志分析：功能主链路放行 ----------
+! 依据：adguardhome-拦截域名分析-2026-12-05.md
+! 这 8 个是配置下发 / Key 校验 / 短链还原 / 一键登录 / 长连接，拦了会功能异常，不是广告
+@@||opt.doubao.com^
+@@||apikey.map.qq.com^
+@@||appcfg.v.qq.com^
+@@||dig.bdurl.net^
+@@||is.snssdk.com^
+@@||id6.me^
+@@||sdk-open-phone.getui.com^
+@@||mars.jd.com^
+
+! ---------- 2026-12-05 推送 / 消息通道放行（拦了收不到推送） ----------
+! 上游用 ||getui.com^ ||getui.net^ ||gepush.com^ ||jpush.cn^ 整域拦，
+! 这里只按子域例外放行长连接，靠 AGH「例外优先于拦截」生效；
+! 刻意不写 @@||getui.com^，避免把营销推送一起放开。
+@@||sdk.open.talk.getui.com^
+@@||sdk.open.talk.getui.net^
+@@||talk.bz.getui.com^
+@@||talk.bz.getui.net^
+@@||ido.getui.net^
+@@||sdk.open.talk.gepush.com^
+@@||talk.bz.gepush.com^
+@@||ido.gepush.com^
+@@||sis.jpush.io^
+@@||sis-ipv6.jpush.cn^
+@@||s.jpush.cn^
+@@||easytomessage.com^
+
 ! ---------- 个人指定放行 ----------
 @@||stripchat.com^
