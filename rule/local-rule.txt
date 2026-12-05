@@ -95,5 +95,12 @@
 @@||s.jpush.cn^
 @@||easytomessage.com^
 
+! ---------- 2026-12-05 补充：阿里无痕验证 / 字节 TNC 配置网关 ----------
+! 阿里滑块验证（mum = 城盾无痕验证）与字节 TNC 配置下发，拦了会导致登录/下单验证卡死、登录态与灰度异常
+@@||mum.alibabachengdun.com^
+@@||mum.alibabachengdun.net^
+@@||tnc0-aliec2.zijieapi.com^
+@@||tnc0-alisc1.zijieapi.com^
+
 ! ---------- 个人指定放行 ----------
 @@||stripchat.com^
