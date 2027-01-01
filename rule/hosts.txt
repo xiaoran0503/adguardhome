@@ -1,4 +1,4 @@
 ! [关圣®云去广告DNS 去广告规则列表]
 ! Title: hosts.txt
-! Last Modified: 2027-01-01 00:12:40
+! Last Modified: 2027-01-01 14:18:07
 ! Homepage: https://github.com/xiaoran0503/adguardhome/
